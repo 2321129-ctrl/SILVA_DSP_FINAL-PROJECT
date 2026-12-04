@@ -1,4 +1,0 @@
-streamlit>=1.46
-google-genai
-better-profanity
-requests
